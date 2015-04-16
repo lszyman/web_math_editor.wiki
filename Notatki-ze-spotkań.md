@@ -18,3 +18,8 @@ Powinniśmy kłaść nacisk na implementację i testowanie.
 Następne spotkanie odbędzie się za dwa tygodnie. Implementacja to w tym momencie dobry kierunek. Na razie należy skupić się przede wszystkim na wykonaniu CRUD-a, który będzie łączył się z Google SDK, aby zobaczyć czy to dobry pomysł i nasze prace idą w dobrym kierunku.
 Gdy pojawią się konkretne moduły to konieczne będzie uaktualnienie diagramu archutektury.
 Należy znaleźć bibliotekę do generowania grafiki w JavaScript wystarczającą do realizacji postawionego przed nami zadania.
+
+## 10.04.2015
+Jak na razie wszystko jest dobrze.
+Należy doprecyzować diagram architektur i wymagania na podstawie doświadczeń z CRUD. Powinna pojawić się ogólna wizja layoutu itp.
+Należy zamienić historyjki użytkownika na issues itp.
