@@ -16,10 +16,17 @@ Powinniśmy kłaść nacisk na implementację i testowanie.
 
 ## 27.03.2015
 Następne spotkanie odbędzie się za dwa tygodnie. Implementacja to w tym momencie dobry kierunek. Na razie należy skupić się przede wszystkim na wykonaniu CRUD-a, który będzie łączył się z Google SDK, aby zobaczyć czy to dobry pomysł i nasze prace idą w dobrym kierunku.
-Gdy pojawią się konkretne moduły to konieczne będzie uaktualnienie diagramu archutektury.
+Gdy pojawią się konkretne moduły to konieczne będzie uaktualnienie diagramu architektury.
 Należy znaleźć bibliotekę do generowania grafiki w JavaScript wystarczającą do realizacji postawionego przed nami zadania.
 
 ## 10.04.2015
 Jak na razie wszystko jest dobrze.
 Należy doprecyzować diagram architektur i wymagania na podstawie doświadczeń z CRUD. Powinna pojawić się ogólna wizja layoutu itp.
 Należy zamienić historyjki użytkownika na issues itp.
+
+## 17.04.2015
+Następne spotkanie 8.05.2015.
+W następnej iteracji: przybornik, wykorzystanie MathJax (wypisywanie na podstawie LaTeX).
+Należy pisać od razu z testami jednostkowymi.
+
+Na razie bez ewaluacji. W przyszłej iteracji można pomyśleć o jakichś testach integracyjnych itp.
