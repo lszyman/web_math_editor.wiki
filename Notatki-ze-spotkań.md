@@ -30,3 +30,16 @@ W następnej iteracji: przybornik, wykorzystanie MathJax (wypisywanie na podstaw
 Należy pisać od razu z testami jednostkowymi.
 
 Na razie bez ewaluacji. W przyszłej iteracji można pomyśleć o jakichś testach integracyjnych itp.
+
+
+## 24.04.2015
+Spotkanie odbyło się wcześniej z powodu niemożności spotkania się 8.05.2015.
+Zadania do wykonania na 16.05.2015:
+ - elementy wyrażenia powinny być wstawiane w miejscu położenia kursowa, a nie na końcu
+ - pisanie kodu należy zaczynać od testów
+ - trzymać się zasad inżynierii oprogramowania
+
+Plan:
+ - ewaluacja, wygląd strony
+Oczekiwania:
+ - na spotkaniu 15.05 powinno być wszystko prawie gotowe. Inaczej nie zdążymy później zrobić współpracy z google drive.
