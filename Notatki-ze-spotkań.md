@@ -48,7 +48,7 @@ Oczekiwania:
 ## 22.05.2015
 Ważna uwaga: tworzenie templatów html w javascript - lepsze niż ręczne tworzenie htmla
 
-Pozostały do zrobienia:
+Pozostały do zrobienia lub usprawnienia:
  - logowanie
  - zapisywanie
  - współpraca przy edycji
