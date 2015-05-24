@@ -43,3 +43,15 @@ Plan:
  - ewaluacja, wygląd strony
 Oczekiwania:
  - na spotkaniu 15.05 powinno być wszystko prawie gotowe. Inaczej nie zdążymy później zrobić współpracy z google drive.
+
+
+## 22.05.2015
+Ważna uwaga: tworzenie templatów html w javascript - lepsze niż ręczne tworzenie htmla
+
+Pozostały do zrobienia:
+ - logowanie
+ - zapisywanie
+ - współpraca przy edycji
+ - poprawki kodu (np. te templaty)
+
+Jest nieźle, najważniejsze elementy systemu zostały zrobione. Za tydzień formalnie zakończenie, ale się nie spotykamy wtedy, lecz dopiero 29.05.
