@@ -55,3 +55,14 @@ Pozostały do zrobienia lub usprawnienia:
  - poprawki kodu (np. te templaty)
 
 Jest nieźle, najważniejsze elementy systemu zostały zrobione. Za tydzień formalnie zakończenie, ale się nie spotykamy wtedy, lecz dopiero 29.05.
+
+## 29.05.2015
+Projekt w zasadzie jest skończony - za tydzień nie ma zajęć - wystarczy wykonać poprawki.
+Zastanowić się nad kwestiami bezpieczeństwa.
+Jak poprawimy to należy przesłać maila, że projekt jest gotowy do oceny.
+
+Bugi i do zrobienia:
+ - przy współpracy i pisaniu w środku tekstu kursor przeskakuje na koniec tekstu nawet dla piszącego
+ - testy autentykacji i innych rzeczy zrobionych w angularze
+
+Spotkanie może odbyć się na przykład 12 czerwca.
