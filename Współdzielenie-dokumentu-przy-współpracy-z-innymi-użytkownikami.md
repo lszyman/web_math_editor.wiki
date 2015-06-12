@@ -1,0 +1,6 @@
+- Zalecane jest aby plik znajdował się w folderze głównym na Google Drive - "Mój Dysk".
+- Użytkownik_1 udostępnia użytkownikowi_2 plik .txt zawierający wyrażenie matematyczne w formie LATEX.
+- Użytkownik_2 przenosi plik do folderu "Mój Dysk".
+- Obaj użytkownicy otwierają plik w witrynie, za pomocą przycisku "Open from Google Drive", znajdującym się w prawym górnym rogu strony.
+- Teraz mogą równocześnie ten plik wspólnie edytować.
+- Uwaga! Zmiany w pliku nie zostaną uwzględnione dopóki użytkownik nie wybierze przycisku "Save to Google Drive".
